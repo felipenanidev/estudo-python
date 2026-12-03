@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Arquivo temporário do Code Runner (VS Code)
+tempCodeRunnerFile.py
+
+# Sistema
+.DS_Store
+Thumbs.db

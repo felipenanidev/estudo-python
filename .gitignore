@@ -8,6 +8,15 @@ venv/
 # Arquivo temporário do Code Runner (VS Code)
 tempCodeRunnerFile.py
 
+# Configurações de editor
+.vscode/
+.idea/
+
+# Documentos de referência (ficam só no computador)
+*.docx
+*.pdf
+
 # Sistema
 .DS_Store
 Thumbs.db
+desktop.ini

@@ -3,13 +3,11 @@ import random
 
 vida_jogador = 100
 árvore = random.randint(1, 100)
-dano_jogador = random.randint(5, 10)
 tentativa = 0
 
 
 print("Um alienígena está escondido atrás de uma árvore")
 print("Cada árvore foi numerada de 1 a 100.")
-print("Você tem 3 tentativas para adivinhar em que árvore")
 print("o alienígena se esconde.")
 print(árvore) # Remova esta linha para tornar o jogo mais interessante :-D
 

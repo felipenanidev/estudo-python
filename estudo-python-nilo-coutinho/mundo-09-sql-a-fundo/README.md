@@ -1,6 +1,6 @@
 # Mundo 9 · SQL a fundo
 
-SELECT, WHERE, GROUP BY, CASE, JOIN e a primeira questão da Shipay.
+SELECT, WHERE, GROUP BY, CASE, JOIN e a primeira questão do teste técnico.
 
 **Fonte:** Nield
 
@@ -20,7 +20,7 @@ SELECT, WHERE, GROUP BY, CASE, JOIN e a primeira questão da Shipay.
 
 **Só leitura, sem pasta:** Nield, caps. 1 e 2 · Por que SQL e o SQLite (e instale o SQLiteStudio)
 
-**Desafio:** Instalar o PostgreSQL e carregar o banco da Shipay: rodar o DDL do teste e inserir dados de exemplo (3 papéis, 5 permissões e 10 usuários).
+**Desafio:** Instalar o PostgreSQL e carregar o banco do teste técnico: rodar o DDL do teste e inserir dados de exemplo (3 papéis, 5 permissões e 10 usuários).
 
 ## Missões
 
@@ -29,4 +29,4 @@ SELECT, WHERE, GROUP BY, CASE, JOIN e a primeira questão da Shipay.
 | Subchefão 9.1 · Filtros no catálogo de renders | [`subchefoes/sub1-filtros-no-catalogo-de-renders`](subchefoes/sub1-filtros-no-catalogo-de-renders) |
 | Subchefão 9.2 · Relatórios do catálogo em SQL | [`subchefoes/sub2-relatorios-do-catalogo-em-sql`](subchefoes/sub2-relatorios-do-catalogo-em-sql) |
 | Subchefão 9.3 · Empréstimos da estante | [`subchefoes/sub3-emprestimos-da-estante`](subchefoes/sub3-emprestimos-da-estante) |
-| Chefão 9.C · Questão 1 da Shipay: consulta SQL | [`chefao-questao-1-consulta-sql`](chefao-questao-1-consulta-sql) · entrega fora daqui |
+| Chefão 9.C · Questão 1 do teste técnico: consulta SQL | [`chefao-questao-1-consulta-sql`](chefao-questao-1-consulta-sql) · entrega fora daqui |

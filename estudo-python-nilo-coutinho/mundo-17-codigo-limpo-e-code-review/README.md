@@ -33,4 +33,4 @@ Os exemplos do livro são em Java, então este mundo é leitura e prática nas m
 | Subchefão 17.2 · Faxina no Orçamentador | [`subchefoes/sub2-faxina-no-orcamentador`](subchefoes/sub2-faxina-no-orcamentador) · entrega fora daqui |
 | Subchefão 17.3 · Testes primeiro | [`subchefoes/sub3-testes-primeiro`](subchefoes/sub3-testes-primeiro) |
 | Desafio · Montar o seu checklist de code review | [`desafio-montar-o-seu-checklist-de-code-review`](desafio-montar-o-seu-checklist-de-code-review) |
-| Chefão 17.C · Questão 7 da Shipay: code review do robô | [`chefao-questao-7-code-review-do-robo`](chefao-questao-7-code-review-do-robo) · entrega fora daqui |
+| Chefão 17.C · Questão 7 do teste técnico: code review do robô | [`chefao-questao-7-code-review-do-robo`](chefao-questao-7-code-review-do-robo) · entrega fora daqui |

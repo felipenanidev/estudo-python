@@ -1,8 +1,8 @@
-# Questão 2 da Shipay: a consulta com o ORM
+# Questão 2 do teste técnico: a consulta com o ORM
 
-Questão do teste da Shipay, no [Mundo 12 · APIs com FastAPI](..).
+Questão do teste técnico, no [Mundo 12 · APIs com FastAPI](..).
 
-> **Fica fora desta pasta:** ela vai na pasta `q2_orm/` do `shipay-backend-challenge`. Esta pasta só marca o lugar no mapa.
+> **Fica fora desta pasta:** ela vai na pasta `q2_orm/` do `backend-challenge`. Esta pasta só marca o lugar no mapa.
 
 "Utilizando a mesma estrutura do banco de dados da questão anterior, reescreva a consulta anterior utilizando um ORM de sua preferência, com a query language padrão do ORM adotado."
 

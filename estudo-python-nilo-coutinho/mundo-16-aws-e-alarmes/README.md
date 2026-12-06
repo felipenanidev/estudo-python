@@ -29,4 +29,4 @@ A prática deste mundo é no console da AWS: não tem pasta de capítulo.
 | Subchefão 16.1 · Mapa dos serviços | [`subchefoes/sub1-mapa-dos-servicos`](subchefoes/sub1-mapa-dos-servicos) |
 | Subchefão 16.2 · API no ar pelo celular | [`subchefoes/sub2-api-no-ar-pelo-celular`](subchefoes/sub2-api-no-ar-pelo-celular) |
 | Subchefão 16.3 · Simulado de incidente | [`subchefoes/sub3-simulado-de-incidente`](subchefoes/sub3-simulado-de-incidente) |
-| Chefão 16.C · Questão 5 da Shipay: rodar local e fazer o deploy | [`chefao-questao-5-rodar-local-e-fazer-o-deploy`](chefao-questao-5-rodar-local-e-fazer-o-deploy) · entrega fora daqui |
+| Chefão 16.C · Questão 5 do teste técnico: rodar local e fazer o deploy | [`chefao-questao-5-rodar-local-e-fazer-o-deploy`](chefao-questao-5-rodar-local-e-fazer-o-deploy) · entrega fora daqui |

@@ -1,8 +1,8 @@
-# Chefão 13.C · Questão 4 da Shipay: API de criar usuário
+# Chefão 13.C · Questão 4 do teste técnico: API de criar usuário
 
 O chefão do [Mundo 13 · Login e projeto completo](..).
 
-> **Fica fora desta pasta:** ela vai na mesma API da questão 3 (`app/` e `tests/` do `shipay-backend-challenge`). Esta pasta só marca o lugar no mapa.
+> **Fica fora desta pasta:** ela vai na mesma API da questão 3 (`app/` e `tests/` do `backend-challenge`). Esta pasta só marca o lugar no mapa.
 
 "Construa uma API REST que irá criar um usuário. Os campos obrigatórios serão nome, e-mail e papel do usuário. A senha será um campo opcional; caso o usuário não informe uma senha, o serviço da API deverá gerar essa senha automaticamente."
 

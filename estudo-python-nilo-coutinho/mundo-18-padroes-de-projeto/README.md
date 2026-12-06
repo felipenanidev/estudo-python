@@ -1,6 +1,6 @@
 # Mundo 18 · Padrões de projeto
 
-Adapter, Facade, Strategy e Factory Method, e a última questão da Shipay.
+Adapter, Facade, Strategy e Factory Method, e a última questão do teste técnico.
 
 **Fonte:** Refactoring.Guru
 
@@ -30,4 +30,4 @@ Este mundo é leitura no Refactoring.Guru e prática nas missões: não tem past
 | Subchefão 18.2 · Taxas de pagamento com Strategy | [`subchefoes/sub2-taxas-de-pagamento-com-strategy`](subchefoes/sub2-taxas-de-pagamento-com-strategy) |
 | Subchefão 18.3 · Fábrica de exportadores | [`subchefoes/sub3-fabrica-de-exportadores`](subchefoes/sub3-fabrica-de-exportadores) |
 | Desafio · Central de notificações | [`desafio-central-de-notificacoes`](desafio-central-de-notificacoes) · entrega fora daqui |
-| Chefão 18.C · Questão 8 da Shipay: padrão de projeto | [`chefao-questao-8-padrao-de-projeto`](chefao-questao-8-padrao-de-projeto) · entrega fora daqui |
+| Chefão 18.C · Questão 8 do teste técnico: padrão de projeto | [`chefao-questao-8-padrao-de-projeto`](chefao-questao-8-padrao-de-projeto) · entrega fora daqui |

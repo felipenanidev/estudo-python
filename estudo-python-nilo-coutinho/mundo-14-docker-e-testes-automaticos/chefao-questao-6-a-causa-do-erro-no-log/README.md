@@ -1,10 +1,10 @@
-# Chefão 14.C · Questão 6 da Shipay: a causa do erro no log
+# Chefão 14.C · Questão 6 do teste técnico: a causa do erro no log
 
 O chefão do [Mundo 14 · Docker e testes automáticos](..).
 
-> **Fica fora desta pasta:** a análise vai na pasta `docs/` do `shipay-backend-challenge`, com a reprodução junto. Esta pasta só marca o lugar no mapa.
+> **Fica fora desta pasta:** a análise vai na pasta `docs/` do `backend-challenge`, com a reprodução junto. Esta pasta só marca o lugar no mapa.
 
-Uma falha aparece só fora do ambiente local, e a infraestrutura já foi descartada. No log do Pod de Jobs aparece um `AttributeError`. O que pode estar causando a falha? (O log completo está no teste da Shipay.)
+Uma falha aparece só fora do ambiente local, e a infraestrutura já foi descartada. No log do Pod de Jobs aparece um `AttributeError`. O que pode estar causando a falha? (O log completo está no teste do teste técnico.)
 
 ## Precisa cumprir
 

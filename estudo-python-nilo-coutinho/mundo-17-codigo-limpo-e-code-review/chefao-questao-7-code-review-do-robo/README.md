@@ -1,8 +1,8 @@
-# Chefão 17.C · Questão 7 da Shipay: code review do robô
+# Chefão 17.C · Questão 7 do teste técnico: code review do robô
 
 O chefão do [Mundo 17 · Código limpo e code review](..).
 
-> **Fica fora desta pasta:** ela vai na pasta `bot/` do `shipay-backend-challenge`, com o `bot.py` anotado (comentários `# REVIEW:`) e o resumo no topo. Esta pasta só marca o lugar no mapa.
+> **Fica fora desta pasta:** ela vai na pasta `bot/` do `backend-challenge`, com o `bot.py` anotado (comentários `# REVIEW:`) e o resumo no topo. Esta pasta só marca o lugar no mapa.
 
 "Ajude-nos fazendo o 'Code Review' do código de um robô/rotina que exporta os dados da tabela 'users' de tempos em tempos." O código está na pasta `bot` do repositório do teste. Não precisa corrigir: basta anotar.
 

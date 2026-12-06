@@ -1,8 +1,8 @@
-# Chefão 18.C · Questão 8 da Shipay: padrão de projeto
+# Chefão 18.C · Questão 8 do teste técnico: padrão de projeto
 
 O chefão do [Mundo 18 · Padrões de projeto](..).
 
-> **Fica fora desta pasta:** a resposta e o diagrama vão na pasta `docs/` do `shipay-backend-challenge`. Esta pasta só marca o lugar no mapa.
+> **Fica fora desta pasta:** a resposta e o diagrama vão na pasta `docs/` do `backend-challenge`. Esta pasta só marca o lugar no mapa.
 
 "Qual ou quais Padrões de Projeto você utilizaria para normalizar serviços de terceiros (tornar múltiplas interfaces de diferentes fornecedores uniformes), por exemplo serviços de disparo de e-mails, ou então disparos de SMS?" Não precisa implementar: basta descrever qual você usaria e por quê.
 

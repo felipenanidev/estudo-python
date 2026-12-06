@@ -1,8 +1,8 @@
-# Chefão 9.C · Questão 1 da Shipay: consulta SQL
+# Chefão 9.C · Questão 1 do teste técnico: consulta SQL
 
 O chefão do [Mundo 9 · SQL a fundo](..).
 
-> **Fica fora desta pasta:** ela vai no repositório privado `shipay-backend-challenge` (que junta as 8 respostas até o Mundo 19), na pasta `q1_sql/`, com o `consulta.sql`. Esta pasta só marca o lugar no mapa.
+> **Fica fora desta pasta:** ela vai no repositório privado `backend-challenge` (que junta as 8 respostas até o Mundo 19), na pasta `q1_sql/`, com o `consulta.sql`. Esta pasta só marca o lugar no mapa.
 
 "Construa uma consulta SQL que retorne o nome, e-mail, a descrição do papel e as descrições das permissões/claims que um usuário possui."
 

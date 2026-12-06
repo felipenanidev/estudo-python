@@ -15,7 +15,7 @@ Projetar um banco: diagrama ER, modelo relacional e normalização.
 | [`cap-05/`](cap-05) | Capítulo 5 · Do diagrama para as tabelas |
 | [`cap-06/`](cap-06) | Capítulo 6 · Normalização |
 | [`subchefoes/`](subchefoes) | As 3 missões bônus do mundo |
-| [`desafio-desenhar-o-diagrama-do-banco-da-shipay/`](desafio-desenhar-o-diagrama-do-banco-da-shipay) | Desafio |
+| [`desafio-desenhar-o-diagrama-do-banco-do-teste/`](desafio-desenhar-o-diagrama-do-banco-do-teste) | Desafio |
 | [`chefao-modelar-o-banco-de-um-estudio/`](chefao-modelar-o-banco-de-um-estudio) | O chefão do mundo |
 
 ## Missões
@@ -25,5 +25,5 @@ Projetar um banco: diagrama ER, modelo relacional e normalização.
 | Subchefão 10.1 · Entidades do dia a dia | [`subchefoes/sub1-entidades-do-dia-a-dia`](subchefoes/sub1-entidades-do-dia-a-dia) |
 | Subchefão 10.2 · O diagrama do seu próprio painel | [`subchefoes/sub2-o-diagrama-do-seu-proprio-painel`](subchefoes/sub2-o-diagrama-do-seu-proprio-painel) |
 | Subchefão 10.3 · Normalizar uma planilha bagunçada | [`subchefoes/sub3-normalizar-uma-planilha-baguncada`](subchefoes/sub3-normalizar-uma-planilha-baguncada) |
-| Desafio · Desenhar o diagrama do banco da Shipay | [`desafio-desenhar-o-diagrama-do-banco-da-shipay`](desafio-desenhar-o-diagrama-do-banco-da-shipay) |
+| Desafio · Desenhar o diagrama do banco do teste | [`desafio-desenhar-o-diagrama-do-banco-do-teste`](desafio-desenhar-o-diagrama-do-banco-do-teste) |
 | Chefão 10.C · Modelar o banco de um estúdio | [`chefao-modelar-o-banco-de-um-estudio`](chefao-modelar-o-banco-de-um-estudio) |

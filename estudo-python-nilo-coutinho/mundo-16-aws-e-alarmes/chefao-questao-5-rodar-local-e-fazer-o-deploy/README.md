@@ -1,8 +1,8 @@
-# Chefão 16.C · Questão 5 da Shipay: rodar local e fazer o deploy
+# Chefão 16.C · Questão 5 do teste técnico: rodar local e fazer o deploy
 
 O chefão do [Mundo 16 · AWS e alarmes](..).
 
-> **Fica fora desta pasta:** ela vai no `README.md` e no guia de deploy em `docs/`, no `shipay-backend-challenge`. Esta pasta só marca o lugar no mapa.
+> **Fica fora desta pasta:** ela vai no `README.md` e no guia de deploy em `docs/`, no `backend-challenge`. Esta pasta só marca o lugar no mapa.
 
 "Crie uma documentação que explique como executar seu projeto em ambiente local e também como deverá ser realizado o 'deploy' em ambiente produtivo."
 

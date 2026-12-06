@@ -26,4 +26,4 @@ O projeto do curso continua na pasta `curso-fastapi-do-zero/` do [Mundo 12](../m
 | Subchefão 14.1 · Orçamentador num container | [`subchefoes/sub1-orcamentador-num-container`](subchefoes/sub1-orcamentador-num-container) |
 | Subchefão 14.2 · Catálogo com PostgreSQL no Compose | [`subchefoes/sub2-catalogo-com-postgresql-no-compose`](subchefoes/sub2-catalogo-com-postgresql-no-compose) |
 | Subchefão 14.3 · CI que reprova | [`subchefoes/sub3-ci-que-reprova`](subchefoes/sub3-ci-que-reprova) · entrega fora daqui |
-| Chefão 14.C · Questão 6 da Shipay: a causa do erro no log | [`chefao-questao-6-a-causa-do-erro-no-log`](chefao-questao-6-a-causa-do-erro-no-log) · entrega fora daqui |
+| Chefão 14.C · Questão 6 do teste técnico: a causa do erro no log | [`chefao-questao-6-a-causa-do-erro-no-log`](chefao-questao-6-a-causa-do-erro-no-log) · entrega fora daqui |

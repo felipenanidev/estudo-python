@@ -6,7 +6,7 @@ O seu primeiro programa, publicado no GitHub do jeito que um time trabalha.
 
 ## Precisa cumprir
 
-- Um arquivo `ola.py` que mostra `Olá, Shipay`.
+- Um arquivo `ola.py` que mostra `Olá, mundo`.
 - O programa rodando no terminal sem erro.
 - Um commit com mensagem clara, enviado pro GitHub.
 - Uma entrada no diário de bordo contando como foi.

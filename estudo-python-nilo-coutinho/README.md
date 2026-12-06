@@ -43,7 +43,7 @@ mundo-04-funcoes/
 ```
 
 - Cada pasta de capítulo e de missão tem um README dizendo o que é. A missão completa fica no painel do roteiro.
-- Missões que viram repositório próprio (como o `organizador-de-renders`) ou que vão no `shipay-backend-challenge` também têm pasta aqui, só com o README dizendo onde estão.
+- Missões que viram repositório próprio (como o `organizador-de-renders`) ou que vão no `backend-challenge` também têm pasta aqui, só com o README dizendo onde estão.
 - Os mundos sem exercício de capítulo (Git, AWS, leituras) têm só as missões. Os cursos que montam um projeto aula a aula (FastAPI do Zero e Flask de A a Z) têm uma pasta pro projeto.
 
 ## Nomes dos arquivos

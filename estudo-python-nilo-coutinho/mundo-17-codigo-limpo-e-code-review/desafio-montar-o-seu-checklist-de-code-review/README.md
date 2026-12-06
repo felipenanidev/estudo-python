@@ -2,7 +2,7 @@
 
 Desafio do [Mundo 17 · Código limpo e code review](..).
 
-A partir do cap. 17 do Código Limpo (odores e heurísticas), junto com a régua da Shipay: desempenho, testes, manutenção, separação de responsabilidades e boas práticas. Você usa esse checklist na questão 7.
+A partir do cap. 17 do Código Limpo (odores e heurísticas), junto com a régua do teste técnico: desempenho, testes, manutenção, separação de responsabilidades e boas práticas. Você usa esse checklist na questão 7.
 
 **Entrega:** o checklist (por exemplo, `checklist.md`), nesta pasta.
 

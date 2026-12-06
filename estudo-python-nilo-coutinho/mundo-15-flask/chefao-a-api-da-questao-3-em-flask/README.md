@@ -2,7 +2,7 @@
 
 O chefão do [Mundo 15 · Flask](..).
 
-> **Fica fora desta pasta:** ela vai na pasta `app_flask/` do `shipay-backend-challenge`, ao lado do `app/`. Esta pasta só marca o lugar no mapa.
+> **Fica fora desta pasta:** ela vai na pasta `app_flask/` do `backend-challenge`, ao lado do `app/`. Esta pasta só marca o lugar no mapa.
 
 A vaga pede Flask e FastAPI: a mesma rota do papel do usuário, agora em Flask, pra comparar os dois na entrevista.
 

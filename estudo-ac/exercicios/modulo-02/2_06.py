@@ -1,0 +1,1 @@
+#Fixação adicional: Calcule a média de 7, 8 e 9.

@@ -1,3 +1,6 @@
+# Escreva um programa para aprovar financiamento de casa: leia o valor da casa, o salário e em quantos
+# anos será pago. A prestação mensal não pode passar de 30% do salário. Mostre se o financiamento foi
+# negado ou o valor da prestação.
 valorDaCasa = float (input("Digite o valor da casa: "))
 salario = float (input("Digite o valor do salário: "))
 anosPagamento = int (input("Digite em quantos anos você vai pagar: "))

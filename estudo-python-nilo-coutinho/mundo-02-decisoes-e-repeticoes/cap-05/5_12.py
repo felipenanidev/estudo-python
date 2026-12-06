@@ -1,3 +1,5 @@
+# Altere o programa anterior para ler também o período do investimento e, a cada mês, pedir um novo
+# depósito que será somado ao saldo.
 deposito = float(input("Digite o valor do depósito: "))
 taxaJuros = float(input("Qual a taxa de juros da poupança em %? ")) / 100
 periodo = int(input("Digite o período do investimento: "))

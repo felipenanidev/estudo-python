@@ -1,3 +1,5 @@
+# Subchefão 1.3 (Ficha de entrega do plano): leia o nome do animador, o número do shot, os frames
+# entregues e os esperados, e diga se a entrega veio com frames a mais, faltando ou completa.
 nome_animador = input("Qual é o nome do animador?")
 numero_shot = input("Qual é o numero do shot?")
 frames_entregues = int(input("Quantos frames ele entregou?"))

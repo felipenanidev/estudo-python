@@ -1,3 +1,5 @@
+# Escreva um programa que leia a distância a percorrer (em km) e a velocidade média esperada (em km/h)
+# e calcule o tempo da viagem em horas e minutos.
 print("Vamos calcular o tempo da sua viagem :)")
 
 distancia = float(input("Digite a distância a ser percorrida em KM: "))

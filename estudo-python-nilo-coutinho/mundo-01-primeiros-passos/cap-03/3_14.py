@@ -1,3 +1,5 @@
+# Uma locadora cobra R$ 60 por dia de aluguel mais R$ 0,15 por km percorrido. Escreva um programa que
+# leia a distância percorrida e a quantidade de dias alugados e calcule o valor a pagar.
 print("Vamos calcular o quanto que você deverá pagar :)")
 
 distancia_percorrida = float (input("Digite a distancia percorrida: "))

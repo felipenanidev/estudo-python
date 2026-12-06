@@ -1,3 +1,5 @@
+# Mesmo enunciado do 4.12 (conta de energia por tipo de instalação), em uma versão revisada com ajuda
+# de IA: valida o tipo de instalação logo no início.
 quantidadeKWh = float (input("Digite a quantidade de KW/h: "))
 print ("Digite qual o tipo de instalação")
 tipoInstalacao = input ("(R) para residências , (I) para indústrias e (C) para comércios: ").upper()

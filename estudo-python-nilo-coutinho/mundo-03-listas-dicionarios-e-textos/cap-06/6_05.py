@@ -1,3 +1,5 @@
+# Altere o programa da fila de banco (6.7) para que as operações possam ser digitadas juntas (ex.:
+# FFFAAAS) e para avisar quando a fila estiver vazia.
 último = 10
 fila = list(range(1, último + 1))
 

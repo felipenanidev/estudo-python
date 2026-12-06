@@ -1,3 +1,5 @@
+# Escreva um programa que procure um valor digitado dentro de uma lista e informe a posição onde ele
+# foi achado, ou que não foi encontrado.
 L = [15, 7, 27, 39]
 p = int(input("Digite o valor a procurar: "))
 x = 0

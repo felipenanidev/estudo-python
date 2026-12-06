@@ -1,3 +1,6 @@
+# Subchefão 1.2 (Nota de serviço no terminal): leia os segundos animados e o valor por segundo,
+# aplique a alíquota de imposto (6% por padrão, ou outra se o usuário informar) e imprima o valor
+# bruto, o imposto e o líquido.
 segundos_animados = float(input("Digite a quantidade de segundos animados: "))
 valor_segundo = float(input("Quanto é o valor por segundo? "))
 

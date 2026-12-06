@@ -1,3 +1,5 @@
+# Dada uma lista de temperaturas, escreva um programa que imprima a temperatura máxima, a mínima e a
+# média.
 L = [-10, -8, 0, 1, 2, 5, -2, -4]
 
 mínimo = L[0]

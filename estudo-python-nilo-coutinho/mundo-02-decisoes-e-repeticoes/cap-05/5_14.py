@@ -1,3 +1,5 @@
+# Escreva um programa que leia números até o usuário digitar 0 e imprima quantos números foram
+# digitados, o total e a média.
 soma = 0
 contador = 0
 

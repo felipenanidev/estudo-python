@@ -1,3 +1,4 @@
+# Escreva um programa que leia três números e imprima qual deles é o maior.
 numero_1 = float (input("Digite o primeiro numero: "))
 numero_2 = float (input("Digite o segundo numero: "))
 numero_3 = float (input("Digite o terceiro numero: "))

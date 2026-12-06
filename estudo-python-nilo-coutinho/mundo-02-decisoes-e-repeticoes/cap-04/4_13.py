@@ -1,3 +1,5 @@
+# Escreva um programa que leia dois números inteiros a e b e diga qual é maior, usando o operador not
+# na condição.
 a = int(input("Digite o valor de a: "))
 b = int(input("Digite o valor de b: "))
 

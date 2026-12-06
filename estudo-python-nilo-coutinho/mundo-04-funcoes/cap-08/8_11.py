@@ -1,3 +1,5 @@
+# Escreva uma função que leia uma string e só a aceite se o tamanho estiver entre um mínimo e um
+# máximo de caracteres, perguntando de novo se estiver fora.
 def tamanho_string(pergunta, minimo, maximo):
     while True:
         v = input(pergunta)

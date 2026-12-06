@@ -1,3 +1,5 @@
+# Altere o programa da fila de banco para trabalhar com duas filas: A e B atendem as filas 1 e 2, F e
+# G adicionam clientes ao fim de cada fila.
 último = 10
 fila1 = list(range(1, último + 1))
 fila2 = list(range(1, último + 1))

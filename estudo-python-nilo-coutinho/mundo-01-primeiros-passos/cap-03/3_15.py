@@ -1,3 +1,5 @@
+# Escreva um programa que leia quantos cigarros a pessoa fuma por dia e há quantos anos fuma, e
+# calcule quantos dias de vida ela perdeu, sabendo que cada cigarro reduz a vida em 10 minutos.
 print ("Vamos calcular o seu desperdicio de vida fumando :)")
 
 cigarros_dia = int(input("Quantos cigarros você pita por dia?: "))

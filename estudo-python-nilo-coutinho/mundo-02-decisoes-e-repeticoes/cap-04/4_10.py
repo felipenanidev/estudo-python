@@ -1,3 +1,5 @@
+# Escreva um programa que leia dois números e a operação desejada (+, -, / ou *) e imprima o
+# resultado, tratando a divisão por zero e operações inválidas.
 numero_1 = float (input("Digite o primeiro numero: "))
 numero_2 = float (input("Digite o segundo numero: "))
 

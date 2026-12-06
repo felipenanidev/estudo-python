@@ -1,3 +1,5 @@
+# Escreva um programa que leia o preço de uma mercadoria e o percentual de desconto e imprima o preço
+# original e o preço com o desconto aplicado.
 preco_mercadoria = float (input ("Digite o valor da mercadoria: "))
 valor_desconto = float (input("Digite o percentual de desconto: "))
 

@@ -1,3 +1,5 @@
+# Teste: função com parâmetros padrão que imprime uma barra de caracteres, chamada com listas de
+# argumentos.
 def barra(n=10, c="*"):
     print (c*n)
     

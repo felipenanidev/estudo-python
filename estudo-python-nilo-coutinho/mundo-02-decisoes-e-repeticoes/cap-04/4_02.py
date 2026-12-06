@@ -1,3 +1,5 @@
+# Escreva um programa que leia a velocidade de um carro. Se passar de 80 km/h, mostre uma mensagem de
+# multa, cobrando R$ 5 por km acima do limite. Se não passar, mostre que está dentro da lei.
 velocidade = int(input("Qual que foi a velocidade do carro? "))
 
 if velocidade > 80:

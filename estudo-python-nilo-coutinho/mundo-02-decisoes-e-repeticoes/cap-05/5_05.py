@@ -1,3 +1,4 @@
+# Escreva um programa que imprima os 10 primeiros múltiplos de 3.
 x = 1
 contador = 0
 

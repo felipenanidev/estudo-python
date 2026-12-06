@@ -1,3 +1,6 @@
+# Escreva um programa que leia o consumo em kWh e o tipo de instalação (R residencial, I industrial, C
+# comercial) e calcule o valor da conta: R até 500 kWh R$ 0,40 e acima R$ 0,65; I até 1000 kWh R$ 0,60
+# e acima R$ 0,55; C até 5000 kWh R$ 0,60 e acima R$ 0,55.
 quantidadeKWh = float (input("Digite a quantidade de KW/h: "))
 print ("Digite qual o tipo de instalação")
 tipoInstalacao = input ("(R) para residências , (I) para indústrias e (C) para comércios: ").upper()

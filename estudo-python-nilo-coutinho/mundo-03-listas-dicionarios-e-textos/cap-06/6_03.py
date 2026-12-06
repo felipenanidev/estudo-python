@@ -1,3 +1,4 @@
+# Escreva um programa que gere uma terceira lista com a união de duas listas, sem repetir elementos.
 lista1 = [1,2,3,4,5,6,7]
 lista2 =[4,5,6,9,11]
 

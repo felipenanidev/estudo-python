@@ -1,3 +1,4 @@
+# Escreva um programa que leia a quantidade de dias, horas e segundos e calcule o total de segundos.
 dias = int(input("Digite a quantidade de dias: "))
 horas = int(input("Digite a quantidade de horas: "))
 segundos = int(input("Digite a quantidade de segundos: "))

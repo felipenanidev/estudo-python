@@ -1,3 +1,5 @@
+# Escreva um programa com um menu (A adição, S subtração, D divisão, M multiplicação, Z sair) que,
+# conforme a operação escolhida, imprima a tabuada completa de 1 a 10 por 1 a 10.
 while True:
     operacao = input("""Bem vindo(a) ao menu.
     Digite a letra para selecionar a operação desejada.

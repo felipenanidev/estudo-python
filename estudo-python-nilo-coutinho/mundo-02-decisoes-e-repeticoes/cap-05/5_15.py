@@ -1,3 +1,6 @@
+# Máquina registradora: leia o código do produto (1 = R$ 0,50; 2 = R$ 1,00; 3 = R$ 4,00; 5 = R$ 7,00;
+# 9 = R$ 8,00) e a quantidade, repetindo até digitar 0, e imprima o total da compra. Códigos inválidos
+# devem ser avisados.
 print("Bem vindo(a) a máquina registradora")
 
 total = 0

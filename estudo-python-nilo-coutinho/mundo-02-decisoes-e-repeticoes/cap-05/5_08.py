@@ -1,3 +1,5 @@
+# Escreva um programa que multiplique dois números usando apenas somas, mostrando as parcelas (ex.: 3
+# x 4 = 4 + 4 + 4 = 12).
 multiplicador = int(input("Digite o primeiro número"))
 multiplicando = int(input("Digite o segundo número"))
 

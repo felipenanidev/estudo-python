@@ -1,3 +1,5 @@
+# Exercício extra: escreva uma função recursiva que faça uma contagem regressiva a partir de um número
+# e, no final, imprima "Valendo !".
 def contagem_regressiva (numero):
     if numero >= 1:
         print (numero)

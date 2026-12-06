@@ -1,3 +1,5 @@
+# Escreva um programa que leia um depósito e a taxa de juros mensal da poupança e, durante 24 meses,
+# imprima o ganho em juros do mês e o total acumulado.
 deposito = float (input("Digite o valor do depósito: "))
 taxaJuros = float(input("Qual a taxa de juros da poupança em %? ")) / 100
 periodo = 24

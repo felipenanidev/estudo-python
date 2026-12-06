@@ -1,3 +1,5 @@
+# Uma empresa de transporte cobra R$ 0,50 por km em viagens de até 200 km e R$ 0,45 por km nas viagens
+# acima disso. Escreva um programa que leia a distância e imprima o valor da passagem.
 distancia = float (input("Qual é a distancia que o passageiro deseja percorrer? "))
 
 if distancia > 200:

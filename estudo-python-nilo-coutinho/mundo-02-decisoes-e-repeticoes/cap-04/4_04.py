@@ -1,3 +1,5 @@
+# Escreva um programa que leia o salário de um funcionário e calcule o aumento: 10% para salários
+# acima de R$ 1.250 e 15% para os demais. Imprima o novo salário.
 salario = float (input("Digite o salário: "))
 
 if salario > 1250:

@@ -1,3 +1,5 @@
+# Escreva um programa que leia o salário e a porcentagem de aumento e imprima o salário anterior e o
+# novo salário com o aumento.
 salario = float (input ("Digite o valor do salario: "))
 aumento = float (input("Digite a porcentagem do aumento: "))
 

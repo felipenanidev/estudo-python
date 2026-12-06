@@ -1,5 +1,7 @@
 # 🧑‍🏫 Mentoria com o Antônio Carlos
 
+Mentor: [@acnaweb](https://github.com/acnaweb)
+
 Exercícios que o Antônio passa nos nossos encontros de terça, fora do livro e do roteiro. Cada arquivo começa com o enunciado num comentário.
 
 | Módulo | Assunto | Exercícios |

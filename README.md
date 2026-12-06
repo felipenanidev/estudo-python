@@ -32,7 +32,7 @@ Tudo o que eu escrevo enquanto estudo fica aqui: os exercícios do livro, os da 
 | | Pasta | O que é |
 | :---: | --- | --- |
 | 📘 | [`estudo-python-nilo-coutinho`](estudo-python-nilo-coutinho) | O roteiro principal. Exercícios do livro **Introdução à Programação com Python**, do Nilo Ney Coutinho Menezes, e as missões de cada mundo, organizados em 20 pastas, uma por mundo. |
-| 🧑‍🏫 | [`estudo-ac`](estudo-ac) | Os exercícios da mentoria com o **Antônio Carlos**. Toda terça mostro o que estudei na semana, e ele passa listas próprias e desafios de programação, separados em módulos. |
+| 🧑‍🏫 | [`estudo-ac`](estudo-ac) | Os exercícios da mentoria com o [**Antônio Carlos**](https://github.com/acnaweb). Toda terça mostro o que estudei na semana, e ele passa listas próprias e desafios de programação, separados em módulos. |
 
 ## 🗺️ A jornada
 
@@ -89,12 +89,12 @@ flowchart LR
 - **Uma fonte por assunto.** Cada mundo tem um livro ou curso principal, e eu só passo pro próximo depois de fechar o chefão.
 - **Enunciado no topo.** Todo exercício começa com o enunciado num comentário, pra eu (e quem for ler) saber o que o código resolve sem abrir o livro.
 - **Missões com cara de trabalho de verdade.** Os subchefões e chefões se passam num estúdio de animação fictício, o *Estúdio Quadro a Quadro*: calculadora de frames, orçamentador, fila de render, catálogo de renders. Os chefões mais pra frente viram projetos que dá pra mostrar.
-- **Mentoria semanal com o Antônio Carlos.** Toda terça a gente revisa o que eu fiz na semana, ele me passa exercícios e desafios novos e me orienta na carreira. Boa parte do ritmo e da direção deste estudo vem dessas conversas.
+- **Mentoria semanal com o [Antônio Carlos](https://github.com/acnaweb).** Toda terça a gente revisa o que eu fiz na semana, ele me passa exercícios e desafios novos e me orienta na carreira. Boa parte do ritmo e da direção deste estudo vem dessas conversas.
 - **IA como comparação, não como atalho.** Primeiro eu faço do meu jeito. Quando uso IA, a versão dela fica ao lado da minha com o sufixo `_IA`, pra comparar as duas soluções.
 
 ## 🙏 Agradecimento
 
-Ao **Antônio Carlos**, pelo acompanhamento nessa transição, pela paciência, pelos exercícios bem escolhidos e conselhos de carreira que eu não encontraria em livro nenhum.
+Ao [**Antônio Carlos**](https://github.com/acnaweb) ([@acnaweb](https://github.com/acnaweb)), pelo acompanhamento nessa transição, pela paciência, pelos exercícios bem escolhidos e conselhos de carreira que eu não encontraria em livro nenhum.
 
 ## 🗂️ Estrutura
 

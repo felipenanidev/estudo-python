@@ -2,12 +2,15 @@
   <img src="assets/banner.svg" alt="Felipe Nani · Back-end Python · roteiro de estudo em 20 mundos" width="100%">
 </p>
 
+<!-- auto:badges -->
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3">
-  <img src="https://img.shields.io/badge/progresso-4%2F20_mundos-2EA043?style=for-the-badge" alt="4 de 20 mundos">
-  <img src="https://img.shields.io/badge/mundo_atual-04_%C2%B7_Fun%C3%A7%C3%B5es-FFD43B?style=for-the-badge&labelColor=30363D" alt="Mundo atual: 04 · Funções">
+  <img src="https://img.shields.io/badge/progresso-4%2F20_mundos-2EA043?style=for-the-badge" alt="progresso: 4/20 mundos">
+  <img src="https://img.shields.io/badge/mundo_atual-04_%C2%B7_Fun%C3%A7%C3%B5es-FFD43B?style=for-the-badge&labelColor=30363D" alt="mundo atual: 04 · Funções">
+  <img src="https://img.shields.io/badge/mentoria-61_exerc%C3%ADcios-1F6FEB?style=for-the-badge" alt="mentoria: 61 exercícios">
   <img src="https://img.shields.io/badge/objetivo-back--end_Python-8957E5?style=for-the-badge" alt="Objetivo: back-end Python">
 </p>
+<!-- /auto:badges -->
 
 <p align="center">
   <a href="#-sobre">Sobre</a> ·
@@ -36,14 +39,18 @@ Tudo o que eu escrevo enquanto estudo fica aqui: os exercícios do livro, os da 
 
 ## 🗺️ A jornada
 
+<!-- auto:jornada -->
 ```mermaid
 flowchart LR
-    A["🐍 Base de Python<br/>mundos 0 a 7"] --> B["🛠️ Ferramentas<br/>Git, SQL e modelagem<br/>mundos 8 a 10"]
-    B --> C["⚙️ Python intermediário<br/>mundo 11"]
-    C --> D["🌐 APIs e web<br/>FastAPI e Flask<br/>mundos 12 a 15"]
-    D --> E["☁️ Nuvem e qualidade<br/>AWS, código limpo, padrões<br/>mundos 16 a 18"]
-    E --> F["🏁 Reta final<br/>mundo 19"]
+    A["🐍 Base de Python<br/>mundos 0 a 7"]
+    B["🛠️ Ferramentas<br/>Git, SQL e modelagem<br/>mundos 8 a 10"]
+    C["⚙️ Python intermediário<br/>mundo 11"]
+    D["🌐 APIs e web<br/>FastAPI e Flask<br/>mundos 12 a 15"]
+    E["☁️ Nuvem e qualidade<br/>AWS, código limpo, padrões<br/>mundos 16 a 18"]
+    F["🏁 Reta final<br/>mundo 19"]
+    A --> B --> C --> D --> E --> F
 
+    classDef feito fill:#2EA043,stroke:#1A7F37,color:#ffffff
     classDef atual fill:#FFD43B,stroke:#B8860B,color:#1a1a1a
     classDef proximo fill:#21262D,stroke:#484F58,color:#C9D1D9
     class A atual
@@ -52,13 +59,13 @@ flowchart LR
 
 **Progresso:** 🟩🟩🟩🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
 
-| Mundo | Assunto | Situação |
-| :---: | --- | :---: |
-| 00 | [Preparação](estudo-python-nilo-coutinho/mundo-00-preparacao) | ✅ |
-| 01 | [Primeiros passos](estudo-python-nilo-coutinho/mundo-01-primeiros-passos) | ✅ |
-| 02 | [Decisões e repetições](estudo-python-nilo-coutinho/mundo-02-decisoes-e-repeticoes) | ✅ |
-| 03 | [Listas, dicionários e textos](estudo-python-nilo-coutinho/mundo-03-listas-dicionarios-e-textos) | ✅ |
-| 04 | [Funções](estudo-python-nilo-coutinho/mundo-04-funcoes) | 🟡 em andamento |
+| Mundo | Assunto | Exercícios | Situação |
+| :---: | --- | :---: | :---: |
+| 00 | [Preparação](estudo-python-nilo-coutinho/mundo-00-preparacao) | — | ✅ |
+| 01 | [Primeiros passos](estudo-python-nilo-coutinho/mundo-01-primeiros-passos) | 13 | ✅ |
+| 02 | [Decisões e repetições](estudo-python-nilo-coutinho/mundo-02-decisoes-e-repeticoes) | 24 | ✅ |
+| 03 | [Listas, dicionários e textos](estudo-python-nilo-coutinho/mundo-03-listas-dicionarios-e-textos) | 16 | ✅ |
+| 04 | [Funções](estudo-python-nilo-coutinho/mundo-04-funcoes) | 10 | 🟡 em andamento |
 
 <details>
 <summary><b>Ver os próximos 15 mundos</b></summary>
@@ -83,6 +90,11 @@ flowchart LR
 | 19 | [Reta final](estudo-python-nilo-coutinho/mundo-19-reta-final) | Guia do Scrum e simulações |
 
 </details>
+<!-- /auto:jornada -->
+
+<!-- auto:mentoria -->
+**Mentoria com o Antônio:** 61 exercícios em 6 módulos (6 concluídos). Módulo mais recente: [06 · Laços de repetição: `for`, `while` e laços aninhados](estudo-ac/exercicios/modulo-06) ✅
+<!-- /auto:mentoria -->
 
 ## 🎮 Como eu estudo
 
@@ -107,11 +119,14 @@ estudo-python/
 │   │   └── chefao-orcamentador-2-0/  o projeto de fechamento
 │   ├── ...                           um mundo por pasta, do 00 ao 19
 │   └── catalogo.json                 mapa de todos os exercícios
-└── estudo-ac/
-    └── exercicios/
-        ├── modulo-01/
-        ├── modulo-02/
-        └── modulo-03/
+├── estudo-ac/
+│   └── exercicios/
+│       ├── modulo-01/                uma pasta por módulo
+│       └── ...
+├── ferramentas/
+│   └── atualizar_progresso.py        atualiza o progresso dos READMEs
+├── progresso.toml                    mundo atual e módulos da mentoria
+└── progresso.json                    números do estudo, gerados pelo robô
 ```
 
 **Nomes dos arquivos:** `5_02.py` é o exercício 5.2. O zero na frente deixa a lista na ordem certa (o `5_02` vem antes do `5_10`). Os programas digitados do livro começam com `programa_`, como `programa_6_07.py`.

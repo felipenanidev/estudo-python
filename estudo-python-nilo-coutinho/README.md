@@ -6,6 +6,7 @@ Venho de 6 anos de animação 3D para games e séries. Estudo com um roteiro pr�
 
 ## Os mundos
 
+<!-- auto:mundos -->
 | Mundo | Fonte | Situação |
 | --- | --- | --- |
 | [0 · Preparação](mundo-00-preparacao) | Nilo, cap. 2, e Pro Git | concluído |
@@ -24,10 +25,11 @@ Venho de 6 anos de animação 3D para games e séries. Estudo com um roteiro pr�
 | [13 · Login e projeto completo](mundo-13-login-e-projeto-completo) | FastAPI do Zero, aulas 6 a 10 | a começar |
 | [14 · Docker e testes automáticos](mundo-14-docker-e-testes-automaticos) | FastAPI do Zero, aulas 11 e 12 | a começar |
 | [15 · Flask](mundo-15-flask) | Flask de A a Z | a começar |
-| [16 · AWS e alarmes](mundo-16-aws-e-alarmes) | Curso Cloud Practitioner e documentação da AWS | a começar |
+| [16 · AWS e alarmes](mundo-16-aws-e-alarmes) | Cloud Practitioner e documentação da AWS | a começar |
 | [17 · Código limpo e code review](mundo-17-codigo-limpo-e-code-review) | Código Limpo | a começar |
 | [18 · Padrões de projeto](mundo-18-padroes-de-projeto) | Refactoring.Guru | a começar |
 | [19 · Reta final](mundo-19-reta-final) | Guia do Scrum e simulações | a começar |
+<!-- /auto:mundos -->
 
 ## Como cada mundo é organizado
 

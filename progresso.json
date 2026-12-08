@@ -1,0 +1,241 @@
+{
+  "mundo_atual": 4,
+  "mundos_concluidos": 4,
+  "total_mundos": 20,
+  "exercicios_do_livro": 63,
+  "mundos": [
+    {
+      "numero": 0,
+      "nome": "Preparação",
+      "fonte": "Nilo, cap. 2, e Pro Git",
+      "pasta": "mundo-00-preparacao",
+      "situacao": "concluido",
+      "exercicios": 0
+    },
+    {
+      "numero": 1,
+      "nome": "Primeiros passos",
+      "fonte": "Nilo, caps. 1 a 3",
+      "pasta": "mundo-01-primeiros-passos",
+      "situacao": "concluido",
+      "exercicios": 13
+    },
+    {
+      "numero": 2,
+      "nome": "Decisões e repetições",
+      "fonte": "Nilo, caps. 4 e 5",
+      "pasta": "mundo-02-decisoes-e-repeticoes",
+      "situacao": "concluido",
+      "exercicios": 24
+    },
+    {
+      "numero": 3,
+      "nome": "Listas, dicionários e textos",
+      "fonte": "Nilo, caps. 6 e 7",
+      "pasta": "mundo-03-listas-dicionarios-e-textos",
+      "situacao": "concluido",
+      "exercicios": 16
+    },
+    {
+      "numero": 4,
+      "nome": "Funções",
+      "fonte": "Nilo, cap. 8",
+      "pasta": "mundo-04-funcoes",
+      "situacao": "em andamento",
+      "exercicios": 10
+    },
+    {
+      "numero": 5,
+      "nome": "Arquivos",
+      "fonte": "Nilo, cap. 9",
+      "pasta": "mundo-05-arquivos",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 6,
+      "nome": "Objetos",
+      "fonte": "Nilo, cap. 10",
+      "pasta": "mundo-06-objetos",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 7,
+      "nome": "Banco de dados com SQLite",
+      "fonte": "Nilo, cap. 11",
+      "pasta": "mundo-07-banco-de-dados-com-sqlite",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 8,
+      "nome": "Git e GitHub",
+      "fonte": "Pro Git",
+      "pasta": "mundo-08-git-e-github",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 9,
+      "nome": "SQL a fundo",
+      "fonte": "Nield",
+      "pasta": "mundo-09-sql-a-fundo",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 10,
+      "nome": "Modelagem de dados",
+      "fonte": "Heuser",
+      "pasta": "mundo-10-modelagem-de-dados",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 11,
+      "nome": "Python intermediário",
+      "fonte": "Python Fluente",
+      "pasta": "mundo-11-python-intermediario",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 12,
+      "nome": "APIs com FastAPI",
+      "fonte": "FastAPI do Zero, aulas 1 a 5",
+      "pasta": "mundo-12-apis-com-fastapi",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 13,
+      "nome": "Login e projeto completo",
+      "fonte": "FastAPI do Zero, aulas 6 a 10",
+      "pasta": "mundo-13-login-e-projeto-completo",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 14,
+      "nome": "Docker e testes automáticos",
+      "fonte": "FastAPI do Zero, aulas 11 e 12",
+      "pasta": "mundo-14-docker-e-testes-automaticos",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 15,
+      "nome": "Flask",
+      "fonte": "Flask de A a Z",
+      "pasta": "mundo-15-flask",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 16,
+      "nome": "AWS e alarmes",
+      "fonte": "Cloud Practitioner e documentação da AWS",
+      "pasta": "mundo-16-aws-e-alarmes",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 17,
+      "nome": "Código limpo e code review",
+      "fonte": "Código Limpo",
+      "pasta": "mundo-17-codigo-limpo-e-code-review",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 18,
+      "nome": "Padrões de projeto",
+      "fonte": "Refactoring.Guru",
+      "pasta": "mundo-18-padroes-de-projeto",
+      "situacao": "a comecar",
+      "exercicios": 0
+    },
+    {
+      "numero": 19,
+      "nome": "Reta final",
+      "fonte": "Guia do Scrum e simulações",
+      "pasta": "mundo-19-reta-final",
+      "situacao": "a comecar",
+      "exercicios": 0
+    }
+  ],
+  "mentoria": {
+    "total_exercicios": 61,
+    "modulos_concluidos": 6,
+    "ultima_entrega": null,
+    "modulos": [
+      {
+        "modulo": 1,
+        "pasta": "modulo-01",
+        "assunto": "Variáveis, tipos e conversão (`str`, `int`, `float`, `bool`)",
+        "feitos": 10,
+        "total": 10,
+        "concluido": true,
+        "primeiro": "1_01",
+        "ultimo": "1_10",
+        "ultima_entrega": null
+      },
+      {
+        "modulo": 2,
+        "pasta": "modulo-02",
+        "assunto": "Contas com variáveis: totais, caixa, descontos",
+        "feitos": 10,
+        "total": 10,
+        "concluido": true,
+        "primeiro": "2_01",
+        "ultimo": "2_10",
+        "ultima_entrega": null
+      },
+      {
+        "modulo": 3,
+        "pasta": "modulo-03",
+        "assunto": "Operadores lógicos (`and`, `or`)",
+        "feitos": 10,
+        "total": 10,
+        "concluido": true,
+        "primeiro": "3_01",
+        "ultimo": "3_10",
+        "ultima_entrega": null
+      },
+      {
+        "modulo": 4,
+        "pasta": "modulo-04",
+        "assunto": "Comparações e validações combinadas",
+        "feitos": 10,
+        "total": 10,
+        "concluido": true,
+        "primeiro": "4_01",
+        "ultimo": "4_10",
+        "ultima_entrega": null
+      },
+      {
+        "modulo": 5,
+        "pasta": "modulo-05",
+        "assunto": "Condicionais: `if`, `elif`, `else`, faixas e classificações",
+        "feitos": 10,
+        "total": 10,
+        "concluido": true,
+        "primeiro": "5_01",
+        "ultimo": "5_10",
+        "ultima_entrega": null
+      },
+      {
+        "modulo": 6,
+        "pasta": "modulo-06",
+        "assunto": "Laços de repetição: `for`, `while` e laços aninhados",
+        "feitos": 11,
+        "total": 10,
+        "concluido": true,
+        "primeiro": "6_01",
+        "ultimo": "6_11",
+        "ultima_entrega": null
+      }
+    ]
+  }
+}

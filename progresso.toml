@@ -1,0 +1,152 @@
+# Progresso do estudo
+#
+# Este é o único arquivo que eu edito à mão para o progresso.
+# O resto (contagem de exercícios, tabelas dos READMEs e o progresso.json)
+# o robô do GitHub (ferramentas/atualizar_progresso.py) calcula sozinho a cada push.
+
+# ---------------------------------------------------------------------------
+# O SINALIZADOR DO ROTEIRO
+# Quando eu fechar o chefão de um mundo, troco este número pelo próximo mundo.
+# Os mundos abaixo dele aparecem como concluídos, e ele como "em andamento".
+# ---------------------------------------------------------------------------
+mundo_atual = 4
+
+# ---------------------------------------------------------------------------
+# MENTORIA COM O ANTÔNIO
+# Quando ele passar um módulo novo, acrescento uma linha com o assunto e o
+# total de exercícios da lista. O módulo ganha ✅ quando a pasta tiver
+# esse total de exercícios.
+# ---------------------------------------------------------------------------
+[[mentoria]]
+modulo = 1
+assunto = "Variáveis, tipos e conversão (`str`, `int`, `float`, `bool`)"
+total = 10
+
+[[mentoria]]
+modulo = 2
+assunto = "Contas com variáveis: totais, caixa, descontos"
+total = 10
+
+[[mentoria]]
+modulo = 3
+assunto = "Operadores lógicos (`and`, `or`)"
+total = 10
+
+[[mentoria]]
+modulo = 4
+assunto = "Comparações e validações combinadas"
+total = 10
+
+[[mentoria]]
+modulo = 5
+assunto = "Condicionais: `if`, `elif`, `else`, faixas e classificações"
+total = 10
+
+[[mentoria]]
+modulo = 6
+assunto = "Laços de repetição: `for`, `while` e laços aninhados"
+total = 10
+
+# ---------------------------------------------------------------------------
+# OS 20 MUNDOS DO ROTEIRO
+# (nome e fonte só mudam se eu mexer no roteiro)
+# ---------------------------------------------------------------------------
+[[mundos]]
+numero = 0
+nome = "Preparação"
+fonte = "Nilo, cap. 2, e Pro Git"
+
+[[mundos]]
+numero = 1
+nome = "Primeiros passos"
+fonte = "Nilo, caps. 1 a 3"
+
+[[mundos]]
+numero = 2
+nome = "Decisões e repetições"
+fonte = "Nilo, caps. 4 e 5"
+
+[[mundos]]
+numero = 3
+nome = "Listas, dicionários e textos"
+fonte = "Nilo, caps. 6 e 7"
+
+[[mundos]]
+numero = 4
+nome = "Funções"
+fonte = "Nilo, cap. 8"
+
+[[mundos]]
+numero = 5
+nome = "Arquivos"
+fonte = "Nilo, cap. 9"
+
+[[mundos]]
+numero = 6
+nome = "Objetos"
+fonte = "Nilo, cap. 10"
+
+[[mundos]]
+numero = 7
+nome = "Banco de dados com SQLite"
+fonte = "Nilo, cap. 11"
+
+[[mundos]]
+numero = 8
+nome = "Git e GitHub"
+fonte = "Pro Git"
+
+[[mundos]]
+numero = 9
+nome = "SQL a fundo"
+fonte = "Nield"
+
+[[mundos]]
+numero = 10
+nome = "Modelagem de dados"
+fonte = "Heuser"
+
+[[mundos]]
+numero = 11
+nome = "Python intermediário"
+fonte = "Python Fluente"
+
+[[mundos]]
+numero = 12
+nome = "APIs com FastAPI"
+fonte = "FastAPI do Zero, aulas 1 a 5"
+
+[[mundos]]
+numero = 13
+nome = "Login e projeto completo"
+fonte = "FastAPI do Zero, aulas 6 a 10"
+
+[[mundos]]
+numero = 14
+nome = "Docker e testes automáticos"
+fonte = "FastAPI do Zero, aulas 11 e 12"
+
+[[mundos]]
+numero = 15
+nome = "Flask"
+fonte = "Flask de A a Z"
+
+[[mundos]]
+numero = 16
+nome = "AWS e alarmes"
+fonte = "Cloud Practitioner e documentação da AWS"
+
+[[mundos]]
+numero = 17
+nome = "Código limpo e code review"
+fonte = "Código Limpo"
+
+[[mundos]]
+numero = 18
+nome = "Padrões de projeto"
+fonte = "Refactoring.Guru"
+
+[[mundos]]
+numero = 19
+nome = "Reta final"
+fonte = "Guia do Scrum e simulações"

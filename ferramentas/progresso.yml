@@ -1,0 +1,44 @@
+# Robô do progresso: a cada push na main, conta os exercícios e
+# atualiza os READMEs e o progresso.json. Se nada mudou, não faz nada.
+name: Atualiza o progresso
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # botão "Run workflow" na aba Actions, pra rodar na mão
+
+permissions:
+  contents: write # deixa o robô fazer o commit dos READMEs
+
+concurrency:
+  group: progresso
+  cancel-in-progress: false
+
+jobs:
+  progresso:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixa o repositório
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # histórico completo, pra saber a data de cada entrega
+
+      - name: Instala o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Calcula o progresso
+        run: python ferramentas/atualizar_progresso.py
+
+      - name: Salva, se algo mudou
+        run: |
+          git add README.md estudo-ac/README.md estudo-python-nilo-coutinho/README.md progresso.json
+          if git diff --cached --quiet; then
+            echo "Nada mudou no progresso."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: atualiza o progresso"
+          git push

@@ -26,20 +26,17 @@ def verificar_sorriso(valor_hora, valor_minuto):
 
     return (sorri_esquerda_hora and sorri_direita_minuto) or (sorri_direita_hora and sorri_esquerda_minuto) # Aqui ela me retorna se vai ser verdadeiro ou falso
 
-#vamos começar com os contadores
-
-entrada_atual = 1
 
 # aquisição dos dados no loop pré definido com 3 repetições. Aqu iaté poderia pedir pro usuário quantas vezes ele quer verificar.
 
-for entradas in range (3):
+for entradas in range (1, 4): #alteração para for , começando em 1 para que a mensagem ao usuário fique correta
     try:
-        valor_hora = int(input(f"Digite o valor da hora / entrada {entrada_atual}: "))
+        valor_hora = int(input(f"Digite o valor da hora / entrada {entradas}: "))
         if valor_hora < 0 or valor_hora > 12:
             print("A hora precisa estar entre 0 e 12.")
             continue
 
-        valor_minuto = int(input(f"Digite o valor do minuto / entrada {entrada_atual}: "))
+        valor_minuto = int(input(f"Digite o valor do minuto / entrada {entradas}: "))
         if valor_minuto < 0 or valor_minuto > 59:
             print("O minuto precisa estar entre 0 e 59.")
             continue
@@ -58,6 +55,5 @@ for entradas in range (3):
     else:
         print(f"O relógio não sorri as {valor_hora}h {valor_minuto:02d}m")
     
-    entrada_atual += 1
 
 

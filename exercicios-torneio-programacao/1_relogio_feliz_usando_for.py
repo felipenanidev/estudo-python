@@ -60,5 +60,4 @@ for entradas in range (3):
     
     entrada_atual += 1
 
-#TEMPO : 37m36s
 

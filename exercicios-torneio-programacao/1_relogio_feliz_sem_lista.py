@@ -62,5 +62,5 @@ while entradas > 0:
     entradas -= 1
     entrada_atual += 1
 
+#TEMPO : 37m36s
 
-    
